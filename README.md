@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-PaketSoft is a Turkish e‑commerce platform offering a comprehensive store API for managing products, stock, orders, and webhooks. It provides developers with endpoints to integrate catalog data, inventory updates, order processing, and real‑time notifications, enabling seamless e‑commerce solutions for online retailers.
+PaketSoft is a Turkish e‑commerce platform that provides a full‑featured store API for managing products, stock, orders, and webhooks. The service enables online retailers to integrate catalog data, inventory updates, order processing, and real‑time notifications into their own applications, offering a seamless e‑commerce solution with customizable storefronts and extensive integration options for payments, shipping, marketplaces, and accounting systems.
 
-**Areas:** Company
+**Areas:** e-commerce · API · Turkish · Store · Webhooks
 
 ## PaketSoft on APIs.io
 
@@ -123,35 +123,36 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://paketsoft.com)
 - [Documentation](https://paketsoft.com/docs)
+- [Pricing](https://paketsoft.com/fiyatlar)
 
 ## API Evangelist rating
 
-**Kin Score 32.2** — thin · rubric 0.28.0 · scored 2026-11-16
+**Kin Score 31.1** — thin · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
-| Contract quality | 51.8 |
-| Contract governance | 79.1 |
+| Discoverability | 57.1 |
+| Contract quality | 52.3 |
+| Contract governance | 22.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 27.9 |
-| Access clarity | 0.0 |
+| Developer ergonomics | 32.7 |
+| Access clarity | 19.1 |
 
-**Agent readiness 35.4** — agent-ready
+**Agent readiness 25.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
